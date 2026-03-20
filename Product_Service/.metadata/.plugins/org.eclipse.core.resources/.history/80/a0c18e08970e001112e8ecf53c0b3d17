@@ -1,0 +1,27 @@
+package com.example.product_service.service;
+
+import com.example.product_service.dto.ProductRequestDto;
+import com.example.product_service.dto.ProductResponseDto;
+import com.example.product_service.dto.ProductUpdateDto;
+import java.util.List;
+
+public interface ProductService {
+    
+    // CREATE
+    ProductResponseDto createProduct(ProductRequestDto productRequestDto);
+    
+    // READ - All
+    List<ProductResponseDto> getAllProducts();
+    
+    // READ - By ID
+    ProductResponseDto getProductById(Long id);
+    
+    // READ - By Category
+    List<ProductResponseDto> getProductsByCategory(String category);
+    
+    // UPDATE
+    ProductResponseDto updateProduct(Long id, ProductUpdateDto productUpdateDto);
+    
+    // DELETE
+    void deleteProduct(Long id);
+}

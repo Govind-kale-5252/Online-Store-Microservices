@@ -1,0 +1,25 @@
+package com.example.order_service.dao;
+
+import com.example.order_service.entities.Order;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+import java.util.List;
+
+@Repository
+public interface OrderDao extends JpaRepository<Order, Long> {
+    
+    // Find orders by user ID
+    List<Order> findByUserId(Long userId);
+    
+    // Find orders by product ID
+    List<Order> findByProductId(Long productId);
+    
+    // Find orders by status
+    List<Order> findByStatus(String status);
+    
+    // Find order by order number
+    Order findByOrderNumber(String orderNumber);
+    
+    // Check if order number exists
+    boolean existsByOrderNumber(String orderNumber);
+}

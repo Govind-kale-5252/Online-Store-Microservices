@@ -1,0 +1,5 @@
+package com.example.eureka_server.testclient;
+
+public class TestClientApplication {
+
+}

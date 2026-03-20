@@ -1,0 +1,33 @@
+package com.example.order_service.service;
+
+import com.example.order_service.dto.OrderRequestDto;
+import com.example.order_service.dto.OrderResponseDto;
+import com.example.order_service.dto.OrderUpdateDto;
+import java.util.List;
+
+public interface OrderService {
+    
+    // CREATE
+    OrderResponseDto createOrder(OrderRequestDto orderRequestDto);
+    
+    // READ - All
+    List<OrderResponseDto> getAllOrders();
+    
+    // READ - By ID
+    OrderResponseDto getOrderById(Long id);
+    
+    // READ - By User ID
+    List<OrderResponseDto> getOrdersByUserId(Long userId);
+    
+    // READ - By Product ID
+    List<OrderResponseDto> getOrdersByProductId(Long productId);
+    
+    // READ - By Status
+    List<OrderResponseDto> getOrdersByStatus(String status);
+    
+    // UPDATE
+    OrderResponseDto updateOrder(Long id, OrderUpdateDto orderUpdateDto);
+    
+    // DELETE
+    void deleteOrder(Long id);
+}

@@ -1,0 +1,18 @@
+# ==================================
+# EUREKA SERVER CONFIGURATION
+# ==================================
+spring.application.name=eureka-server
+server.port=8761
+
+# Critical: Tell Eureka this is ONLY a server, not a client
+eureka.client.register-with-eureka=false
+eureka.client.fetch-registry=false
+eureka.client.enabled=false
+
+# Server settings
+eureka.instance.hostname=localhost
+eureka.server.enable-self-preservation=false
+
+# Logging
+logging.level.com.netflix.eureka=INFO
+logging.level.com.netflix.discovery=INFO

@@ -1,0 +1,35 @@
+spring.application.name=eureka-server
+
+# Server port (Eureka default is 8761)
+server.port=8761
+
+# ==================================
+# EUREKA SERVER CONFIGURATION
+# ==================================
+
+# Don't register with itself (since it's the server)
+eureka.client.register-with-eureka=false
+
+# Don't fetch registry from itself
+eureka.client.fetch-registry=false
+
+# Instance hostname
+eureka.instance.hostname=localhost
+
+# Disable self-preservation for development
+eureka.server.enable-self-preservation=false
+
+# Wait time before shutting down
+eureka.server.wait-time-in-ms-when-sync-empty=0
+
+# ==================================
+# LOGGING
+# ==================================
+logging.level.com.netflix.eureka=INFO
+logging.level.com.netflix.discovery=INFO
+
+# ==================================
+# ACTUATOR ENDPOINTS
+# ==================================
+management.endpoints.web.exposure.include=*
+management.endpoint.shutdown.enabled=true
